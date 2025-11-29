@@ -1,0 +1,13 @@
+SUCCESS: User 'testuser' created.
+Password set for 'testuser'.
+SUCCESS: User 'testuser' deleted.
+ERROR: Home directory for 'testuser' not found.
+ERROR: Home directory for 'testuser' not found.
+ERROR: Home directory for 'testuser' not found.
+SUCCESS: User 'testuser' created.
+Password set for 'testuser'.
+SUCCESS: Backup created at /backups/testuser_2025-11-27_08:48:19.tar.gz
+ERROR: User 'testuser' already exists.
+SUCCESS: User 'testuser1' created.
+Password set for 'testuser1'.
+SUCCESS: User 'testuser' deleted.
